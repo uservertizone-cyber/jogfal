@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  button,
+  input,
+  select,
+  textarea,
+  table,
+  th,
+  td,
+  code,
+  pre {
+    font-family: 'Onest', sans-serif !important;
+  }
+
+  html {
+    background-color: #FAF9F6;
+    color: #18181B;
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #D4AF37 0%, #F3D98B 50%, #B8860B 100%);
+}
+
+.gold-gradient-bar {
+  background: linear-gradient(90deg, #B8860B 0%, #D4AF37 50%, #E8C563 100%);
+}
+
+.gold-text-gradient {
+  background: linear-gradient(135deg, #9A6F09 0%, #C59B27 50%, #8A6508 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.luxury-card {
+  background-color: #FFFFFF;
+  border: 1px solid #EFECE6;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px -4px rgba(184, 134, 11, 0.08);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom scrollbar for horizontal filter strip and tables */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
