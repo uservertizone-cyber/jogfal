@@ -1,0 +1,6 @@
+{
+  "name": "Jogja Menghafal 2026 — Sistem Manajemen & Distribusi Sertifikat",
+  "description": "Aplikasi web responsif untuk mendata, mencari cepat, memverifikasi, dan mencatat serah terima sertifikat 580 peserta Jogja Menghafal 2026 (Instansi/PIC & Mandiri) dengan sinkronisasi Google Sheets dan Apps Script.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
